@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal student developer portfolio of Amrutha Varshini — B.Tech 1st Year Information Technology student at Vishnu Institute of Technology, Bhimavaram." />
+  <title>Amrutha Varshini — Student Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Amrutha Varshini Home">
+        <span class="brand-mark" aria-hidden="true">AV</span>
+        <span class="brand-text">amrutha<span class="accent">.dev</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle light and dark theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary header-cta">Connect</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-backdrop" id="mobile-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <span class="brand-text">amrutha<span class="accent">.dev</span></span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about">About Me</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="#contact" class="btn btn-primary btn-full mobile-cta">Get in Touch</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Home / Hero Section -->
+    <section class="hero section" id="home" aria-label="Home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech 1st Year &bull; Information Technology</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Amrutha Varshini</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm an Information Technology student at
+            <strong>Vishnu Institute of Technology, Bhimavaram</strong>, exploring
+            <span class="role-rotator" id="role-rotator" aria-live="polite">Web Development</span>
+            and building a strong foundation in modern technology and coding.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#about" class="btn btn-secondary">About Me</a>
+          </div>
+
+          <!-- Update href attributes below with your personal profile links -->
+          <div class="hero-socials" aria-label="Profile links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="#contact" class="social-pill" aria-label="Contact Amrutha Varshini">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Student Profile Code Card -->
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="code-card">
+            <div class="code-card-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">amrutha.profile.js</span>
+              <span class="code-badge">IT Student</span>
+            </div>
+            <pre class="code-body"><code><span class="tk-kw">const</span> <span class="tk-var">student</span> <span class="tk-op">=</span> {
+  <span class="tk-key">name</span>: <span class="tk-str">"Amrutha Varshini"</span>,
+  <span class="tk-key">education</span>: <span class="tk-str">"B.Tech 1st Year"</span>,
+  <span class="tk-key">branch</span>: <span class="tk-str">"Information Technology"</span>,
+  <span class="tk-key">college</span>: <span class="tk-str">"Vishnu Institute of Technology"</span>,
+  <span class="tk-key">location</span>: <span class="tk-str">"Bhimavaram"</span>,
+  <span class="tk-key">learning</span>: [<span class="tk-str">"HTML"</span>, <span class="tk-str">"CSS"</span>, <span class="tk-str">"C"</span>, <span class="tk-str">"Python"</span>],
+  <span class="tk-key">interests</span>: [
+    <span class="tk-str">"Coding"</span>,
+    <span class="tk-str">"Technology"</span>,
+    <span class="tk-str">"Reading Books"</span>,
+    <span class="tk-str">"Listening to Music"</span>
+  ]
+};</code></pre>
+            <div class="code-card-footer">
+              <div class="mini-stat">
+                <span class="mini-stat-label">Year</span>
+                <span class="mini-stat-value">B.Tech 1st Year</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat-label">Branch</span>
+                <span class="mini-stat-value">Info. Technology</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat-label">City</span>
+                <span class="mini-stat-value">Bhimavaram</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title" id="about-heading">Curious learner &amp; aspiring software developer</h2>
+          <p class="section-desc">
+            Building my technical foundation one concept and line of code at a time.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card about-story reveal">
+            <div class="avatar-row">
+              <div class="avatar-illustration" aria-hidden="true">
+                <svg viewBox="0 0 80 80" width="72" height="72" fill="none">
+                  <rect width="80" height="80" rx="20" fill="url(#avatarGrad)"/>
+                  <circle cx="40" cy="31" r="13" fill="#fff" fill-opacity="0.92"/>
+                  <path d="M18 66c0-11.046 9.85-20 22-20s22 8.954 22 20" fill="#fff" fill-opacity="0.92"/>
+                  <defs>
+                    <linearGradient id="avatarGrad" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#6366F1"/>
+                      <stop offset="1" stop-color="#06B6D4"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <div>
+                <h3 class="about-name">Amrutha Varshini</h3>
+                <p class="about-role">B.Tech 1st Year &bull; Information Technology</p>
+              </div>
+            </div>
+
+            <p>
+              Hello! I'm <strong>Amrutha Varshini</strong>, a first-year B.Tech student pursuing
+              <strong>Information Technology</strong> at <strong>Vishnu Institute of Technology, Bhimavaram</strong>.
+              I enjoy discovering how software works under the hood and turning ideas into clean, structured web pages and programs.
+            </p>
+            <p>
+              Right now, I am focused on learning the core building blocks of software development —
+              practicing web design with <strong>HTML</strong> and <strong>CSS</strong> alongside programming
+              fundamentals in <strong>C</strong> and <strong>Python</strong>. Outside of my studies, you'll
+              often find me reading a good book or listening to music.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-number">1st Year</span>
+                <span class="highlight-label">B.Tech Undergraduate</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-number">IT</span>
+                <span class="highlight-label">Information Technology</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-number">VIT</span>
+                <span class="highlight-label">Bhimavaram Campus</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <article class="about-card principle-card reveal" data-delay="80">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <h3>Education</h3>
+              <ul class="timeline-list">
+                <li>
+                  <span class="timeline-year">B.Tech 1st Year</span>
+                  <div>
+                    <strong>Information Technology</strong>
+                    <span>Vishnu Institute of Technology, Bhimavaram</span>
+                  </div>
+                </li>
+              </ul>
+            </article>
+
+            <article class="about-card principle-card reveal" data-delay="140">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                </svg>
+              </div>
+              <h3>Interests &amp; Hobbies</h3>
+              <p>Things that keep me curious, creative, and inspired every day.</p>
+              <div class="interest-tags">
+                <span>Coding</span>
+                <span>Technology</span>
+                <span>Reading Books</span>
+                <span>Listening to Music</span>
+              </div>
+            </article>
+
+            <article class="about-card principle-card reveal" data-delay="200">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Current Focus</h3>
+              <p>Practicing responsive web layouts, writing structured C programs, and exploring Python problem-solving.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Skills</span>
+          <h2 class="section-title" id="skills-heading">Skills I'm learning</h2>
+          <p class="section-desc">
+            Core web technologies and programming languages I am actively studying and practicing in my 1st year.
+          </p>
+        </div>
+
+        <div class="skills-grid skills-grid-4">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <div>
+                <h3>HTML</h3>
+                <p>Web Structure</p>
+              </div>
+            </div>
+            <p class="skill-description">
+              Learning semantic tags, clean document structure, forms, links, and accessible page markup.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-status-tag">Learning</span>
+              <span>Semantic Tags</span>
+              <span>Forms</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="70">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M3 9h18M9 21V9"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>CSS</h3>
+                <p>Styling &amp; Layout</p>
+              </div>
+            </div>
+            <p class="skill-description">
+              Practicing Flexbox, CSS Grid, responsive media queries, typography, and modern visual styling.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-status-tag">Learning</span>
+              <span>Flexbox &amp; Grid</span>
+              <span>Responsive Design</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="140">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <path d="M9 9h6v6H9z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>C Programming</h3>
+                <p>Core Logic &amp; Basics</p>
+              </div>
+            </div>
+            <p class="skill-description">
+              Building problem-solving habits with control flow, functions, arrays, pointers, and structured code.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-status-tag">Learning</span>
+              <span>Functions &amp; Arrays</span>
+              <span>Logic Building</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" data-delay="210">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Python</h3>
+                <p>Scripting &amp; Problem Solving</p>
+              </div>
+            </div>
+            <p class="skill-description">
+              Exploring readable syntax, data structures, loops, and beginner-friendly programming exercises.
+            </p>
+            <div class="skill-tags">
+              <span class="skill-status-tag">Learning</span>
+              <span>Basics &amp; Loops</span>
+              <span>Data Structures</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">03 / Projects</span>
+            <h2 class="section-title" id="projects-heading">Projects &amp; Practice Builds</h2>
+            <p class="section-desc">
+              Editable project placeholders I can customize and expand as I create new applications.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by topic">
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="html-css">HTML &amp; CSS</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="c-prog">C Programming</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="python">Python</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- EDITABLE PROJECT PLACEHOLDER 1 -->
+          <article class="project-card reveal" data-category="html-css" data-project="portfolio">
+            <div class="project-preview preview-indigo" aria-hidden="true">
+              <svg viewBox="0 0 400 220" class="project-svg">
+                <rect x="24" y="24" width="352" height="172" rx="14" fill="#0f172a" stroke="#334155"/>
+                <circle cx="48" cy="44" r="5" fill="#f87171"/>
+                <circle cx="64" cy="44" r="5" fill="#fbbf24"/>
+                <circle cx="80" cy="44" r="5" fill="#34d399"/>
+                <rect x="44" y="68" width="160" height="18" rx="6" fill="#6366f1"/>
+                <rect x="44" y="96" width="220" height="10" rx="4" fill="#475569"/>
+                <rect x="44" y="114" width="180" height="10" rx="4" fill="#334155"/>
+                <rect x="44" y="140" width="90" height="28" rx="8" fill="#06b6d4"/>
+                <rect x="280" y="68" width="76" height="100" rx="10" fill="#1e293b" stroke="#334155"/>
+              </svg>
+              <span class="project-category-badge">HTML &amp; CSS</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>My responsive student portfolio showcasing my education at Vishnu Institute of Technology, learning skills, and interests.</p>
+              <ul class="tech-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="portfolio">View Details &rarr;</button>
+                <div class="project-ext">
+                  <a href="#home">Top</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDITABLE PROJECT PLACEHOLDER 2 -->
+          <article class="project-card reveal" data-category="html-css" data-project="web-placeholder" data-delay="80">
+            <div class="project-preview preview-cyan" aria-hidden="true">
+              <svg viewBox="0 0 400 220" class="project-svg">
+                <rect x="24" y="24" width="352" height="172" rx="14" fill="#0f172a" stroke="#334155"/>
+                <rect x="46" y="48" width="140" height="124" rx="10" fill="#1e293b"/>
+                <rect x="62" y="66" width="108" height="14" rx="4" fill="#06b6d4"/>
+                <rect x="62" y="92" width="84" height="10" rx="4" fill="#475569"/>
+                <rect x="62" y="112" width="96" height="10" rx="4" fill="#475569"/>
+                <rect x="206" y="48" width="148" height="56" rx="10" fill="#1e293b"/>
+                <rect x="206" y="116" width="148" height="56" rx="10" fill="#1e293b"/>
+              </svg>
+              <span class="project-category-badge">Placeholder</span>
+            </div>
+            <div class="project-body">
+              <h3>Web Layout Project (Placeholder)</h3>
+              <p>Editable slot for an upcoming HTML &amp; CSS project — such as a tribute page, responsive landing page, or study planner UI.</p>
+              <ul class="tech-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Editable Slot</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="web-placeholder">View Details &rarr;</button>
+                <div class="project-ext">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository placeholder">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDITABLE PROJECT PLACEHOLDER 3 -->
+          <article class="project-card reveal" data-category="c-prog" data-project="c-placeholder" data-delay="160">
+            <div class="project-preview preview-violet" aria-hidden="true">
+              <svg viewBox="0 0 400 220" class="project-svg">
+                <rect x="24" y="24" width="352" height="172" rx="14" fill="#0f172a" stroke="#334155"/>
+                <rect x="44" y="48" width="312" height="124" rx="10" fill="#1e293b"/>
+                <rect x="62" y="68" width="120" height="10" rx="4" fill="#a78bfa"/>
+                <rect x="62" y="90" width="210" height="10" rx="4" fill="#64748b"/>
+                <rect x="62" y="112" width="170" height="10" rx="4" fill="#64748b"/>
+                <rect x="62" y="134" width="140" height="10" rx="4" fill="#38bdf8"/>
+              </svg>
+              <span class="project-category-badge">C Programming</span>
+            </div>
+            <div class="project-body">
+              <h3>C Console Project (Placeholder)</h3>
+              <p>Editable slot for a C programming project — for example, a menu-driven calculator, grade tracker, or number guessing game.</p>
+              <ul class="tech-list">
+                <li>C Programming</li>
+                <li>Console App</li>
+                <li>Editable Slot</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="c-placeholder">View Details &rarr;</button>
+                <div class="project-ext">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository placeholder">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDITABLE PROJECT PLACEHOLDER 4 -->
+          <article class="project-card reveal" data-category="python" data-project="python-placeholder" data-delay="220">
+            <div class="project-preview preview-emerald" aria-hidden="true">
+              <svg viewBox="0 0 400 220" class="project-svg">
+                <rect x="24" y="24" width="352" height="172" rx="14" fill="#0f172a" stroke="#334155"/>
+                <circle cx="116" cy="110" r="42" fill="none" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4"/>
+                <circle cx="116" cy="110" r="18" fill="#10b981" fill-opacity="0.25" stroke="#34d399" stroke-width="2"/>
+                <rect x="188" y="66" width="156" height="20" rx="6" fill="#1e293b"/>
+                <rect x="188" y="98" width="124" height="20" rx="6" fill="#1e293b"/>
+                <rect x="188" y="130" width="140" height="20" rx="6" fill="#1e293b"/>
+              </svg>
+              <span class="project-category-badge">Python</span>
+            </div>
+            <div class="project-body">
+              <h3>Python Mini Project (Placeholder)</h3>
+              <p>Editable slot for a Python beginner project — such as a quiz application, simple to-do list, or study timer script.</p>
+              <ul class="tech-list">
+                <li>Python</li>
+                <li>Scripting</li>
+                <li>Editable Slot</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="python-placeholder">View Details &rarr;</button>
+                <div class="project-ext">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository placeholder">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Contact</span>
+          <h2 class="section-title" id="contact-heading">Let's connect</h2>
+          <p class="section-desc">
+            Feel free to reach out to share learning resources, collaborate on student projects, or say hello.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <h3>Student Details</h3>
+              <p>Always happy to connect with fellow students, developers, and mentors.</p>
+
+              <div class="contact-methods">
+                <!-- Replace with your personal email address -->
+                <div class="contact-method">
+                  <span class="method-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </span>
+                  <div class="method-details">
+                    <span class="method-label">Email (Placeholder)</span>
+                    <a href="mailto:amrutha.varshini@example.com" class="method-value">amrutha.varshini@example.com</a>
+                  </div>
+                  <button type="button" class="copy-btn" id="copy-email" data-copy="amrutha.varshini@example.com" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+
+                <div class="contact-method">
+                  <span class="method-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <div class="method-details">
+                    <span class="method-label">College &amp; Location</span>
+                    <span class="method-value">Vishnu Institute of Technology, Bhimavaram</span>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <span class="method-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                  </span>
+                  <div class="method-details">
+                    <span class="method-label">Program</span>
+                    <span class="method-value">B.Tech 1st Year &bull; Information Technology</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate data-delay="100">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+                <span class="field-error" id="name-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project idea, study collaboration, or hello" required />
+              <span class="field-error" id="subject-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="message-error" role="alert"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="submit-btn">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Amrutha Varshini. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6"></path>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <span class="modal-category" id="modal-category"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="modal-metrics" id="modal-metrics"></div>
+      <div class="modal-section">
+        <h4>Project Notes</h4>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+      </div>
+      <div class="modal-footer">
+        <div class="tech-list" id="modal-tech"></div>
+        <div class="modal-links">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="modal-code-link">Repository</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
